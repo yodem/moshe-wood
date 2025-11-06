@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "catalog": "Catalog",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Handcrafted Wood & Epoxy Creations",
+    "subtitle": "Beautiful, unique pieces that blend natural wood with modern epoxy resin",
+    "cta": "View Our Work"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We specialize in creating stunning woodcraft pieces enhanced with epoxy resin. Each piece is carefully handcrafted to bring out the natural beauty of wood while adding a modern touch with colorful epoxy. Our passion for craftsmanship shines through in every creation."
+  },
+  "catalog": {
+    "title": "Our Creations",
+    "subtitle": "Explore our collection of handcrafted pieces",
+    "price": "Price",
+    "viewDetails": "View Details",
+    "sections": {
+      "riverTables": {
+        "title": "River Tables",
+        "items": {
+          "item1": {
+            "title": "Blue River Epoxy Table",
+            "description": "Stunning river table with natural wood edges and beautiful blue epoxy flow"
+          },
+          "item2": {
+            "title": "Natural Wood River Table",
+            "description": "Classic river table design with warm wood tones and clear epoxy"
+          },
+          "item3": {
+            "title": "Custom Length River Table",
+            "description": "Perfect for large dining rooms, custom made to your specifications"
+          },
+          "item4": {
+            "title": "Ocean Blue River Table",
+            "description": "Mesmerizing ocean-inspired design with turquoise epoxy waves"
+          },
+          "item5": {
+            "title": "Purple Nebula River Table",
+            "description": "Cosmic-inspired design with purple epoxy swirls and live edge wood"
+          }
+        }
+      },
+      "coffeeTables": {
+        "title": "Coffee Tables",
+        "items": {
+          "item1": {
+            "title": "Live Edge Coffee Table",
+            "description": "Beautiful live edge coffee table with epoxy accents"
+          },
+          "item2": {
+            "title": "Modern Minimalist Table",
+            "description": "Sleek design combining wood and epoxy resin"
+          },
+          "item3": {
+            "title": "Geometric Epoxy Table",
+            "description": "Contemporary design with geometric epoxy patterns"
+          },
+          "item4": {
+            "title": "Rustic Farmhouse Table",
+            "description": "Charming rustic style with reclaimed wood and colored epoxy"
+          },
+          "item5": {
+            "title": "Golden Hour Coffee Table",
+            "description": "Warm golden epoxy accents complementing natural wood grain"
+          }
+        }
+      },
+      "wallArt": {
+        "title": "Wall Art & Decor",
+        "items": {
+          "item1": {
+            "title": "Epoxy Wall Art",
+            "description": "Unique wall decoration featuring colorful epoxy resin patterns"
+          },
+          "item2": {
+            "title": "Wood & Epoxy Sculpture",
+            "description": "Handcrafted sculpture combining natural wood with artistic epoxy"
+          },
+          "item3": {
+            "title": "Abstract Resin Panel",
+            "description": "Modern abstract art piece with flowing epoxy colors"
+          },
+          "item4": {
+            "title": "Live Edge Wall Mount",
+            "description": "Natural wood shelf with colorful epoxy river detail"
+          },
+          "item5": {
+            "title": "Botanical Epoxy Art",
+            "description": "Preserved botanical elements encased in clear epoxy resin"
+          }
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send Message",
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email address",
+      "messageRequired": "Message is required"
+    },
+    "info": {
+      "title": "Contact Information",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "instagram": "Instagram"
+    }
+  }
+}
